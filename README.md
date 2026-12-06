@@ -1,5 +1,5 @@
 
-My-fast is an open-source project designed to provide a fast, lightweight, and modular foundation for your applications. Note: Replace any bracketed placeholders (such as [your-username]) with your actual project details.
+My-fast is an open-source project designed to provide a fast, lightweight, and modular foundation for your applications. Note: Replace any bracketed placeholders (such as [rifathasan64) with your actual project details.
 Features
 Fast & Lightweight: Built with a minimal footprint for quick setup and responsiveness.
 Modular Architecture: Cleanly structured so contributors can extend or customize it easily.
